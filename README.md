@@ -8,11 +8,12 @@
 <img src="ides.gif" width="1000"/>
 <img src="sitesilike.gif" width="400"/>
 
-## alternativeto.net
+## [!(AlternativeTo)[alternativeto.net]]
+Find alternatives to sites, apps and services, filtering by functionality, platform, or price. Great for finding FOSS alternatives to popular programs that may be paywalled or freemium. 
 
-## delphi.tools
+## [!(Delphi Tools)[delphi.tools]]
 
-## nandomp4.com
+## [!(NandoMP4)[nandomp4.com]]
 
 <img src="aboutme.gif" width="300"/>
 
