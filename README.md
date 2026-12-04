@@ -8,12 +8,14 @@
 <img src="ides.gif" width="1000"/>
 <img src="sitesilike.gif" width="400"/>
 
-## [!(AlternativeTo)[alternativeto.net]]
+## ![AlternativeTo](https://alternativeto.net/)
 Find alternatives to sites, apps and services, filtering by functionality, platform, or price. Great for finding FOSS alternatives to popular programs that may be paywalled or freemium. 
 
-## [!(Delphi Tools)[delphi.tools]]
+## ![Delphi Tools](https://delphi.tools/)
+Collection of free tools with diverse functionality. No accounts or telemetry, data is processed on the device.
 
-## [!(NandoMP4)[nandomp4.com]]
+## ![NandoMP4)(nandomp4.com/)
+Artistic assets for stylish creations, just very good!
 
 <img src="aboutme.gif" width="300"/>
 
